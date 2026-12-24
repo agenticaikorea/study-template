@@ -1,0 +1,19 @@
+# 비밀값
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig
+*.kubeconfig
+
+# 운영체제와 편집기
+.DS_Store
+.idea/
+.vscode/
+
+# 실습 환경
+.venv/
+venv/
+__pycache__/
+node_modules/
