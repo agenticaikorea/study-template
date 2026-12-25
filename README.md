@@ -27,8 +27,8 @@
 스터디 모집은 디스코드 `#스터디-안내`와 사이트의 [스터디 탭](https://agenticaikorea.org/study/)에서 알려 드립니다. 모집 글에 적힌
 방법으로 신청해 주시면 됩니다. 디스코드 서버에 처음 오시면 [초대 링크](https://discord.gg/gqPSW4qtKE)로 먼저 참여해 주세요.
 
-모임에서 다룬 내용은 PR로 남깁니다. 방법은 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다. 스터디에 참여하지 않는 분도 틀린
-내용이나 오타를 이슈나 PR로 알려 주실 수 있습니다.
+모임에서 다룬 내용은 PR로 남깁니다. 본인 블로그에 정리한 글은 링크만 남겨도 됩니다. 방법은
+[CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다. 스터디에 참여하지 않는 분도 틀린 내용이나 오타를 이슈나 PR로 알려 주실 수 있습니다.
 
 모두 [행동 강령](https://github.com/agenticaikorea/community/blob/main/code-of-conduct.md)을 지킵니다.
 
